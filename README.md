@@ -26,7 +26,7 @@
 </p>
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=[본인ID]&color=blue&style=flat-square&label=PROFILE+VIEWS" alt="Views" />
+  <img src="https://komarev.com/ghpvc/?username=[DongjaeMoon]&color=blue&style=flat-square&label=PROFILE+VIEWS" alt="Views" />
 </p>
 <!--
 **DongjaeMoon/DongjaeMoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

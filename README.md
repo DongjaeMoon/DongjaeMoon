@@ -21,7 +21,7 @@
 
 ### 📫 Connect with me
 <p align="left">
-  <a href="https://github.com/[DongjaeMoon]"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/DongjaeMoon"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
   <a href="mailto:djmoon2002@snu.ac.kr"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
